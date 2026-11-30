@@ -1,0 +1,304 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-width: 1000px;
+    min-height: 100vh;
+    background: #eef0f2;
+    color: #17212e;
+    font-family: Barlow;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: blue;
+}
+
+.omotac {
+    width: 960px;
+    margin: 0 auto;
+}
+
+.zaglavlje {
+    background: #17212e;
+    border-bottom: 6px solid red;
+}
+
+.zaglavlje .omotac {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 76px;
+}
+
+.logo {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo i {
+    margin-right: 8px;
+    color: orange;
+}
+
+.meni {
+    display: flex;
+    gap: 4px;
+    list-style: none;
+}
+
+.meni a {
+    display: block;
+    padding: 8px 11px;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.meni i {
+    margin-right: 6px;
+}
+
+.meni a:hover {
+    background: #2c3b50;
+}
+
+.meni a[aria-current="page"] {
+    background: white;
+    color: #17212e;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.fitness {
+    width: 300px;
+    height: auto;
+}
+
+h1 {
+    margin-bottom: 12px;
+    font-size: 56px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+h3 {
+    margin-bottom: 8px;
+    font-size: 26px;
+}
+
+section {
+    padding: 48px 0 0;
+}
+
+main {
+    flex: 1;
+    padding-bottom: 64px;
+}
+
+.uvod {
+    max-width: 640px;
+    font-size: 20px;
+}
+
+.dugme {
+    display: inline-block;
+    padding: 12px 26px;
+    border: 2px solid red;
+    border-radius: 4px;
+    background: red;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.dugme:hover {
+    background: darkred;
+    border-color: darkred;
+}
+
+.naslovna {
+    padding: 48px 0 0;
+    background: #22303f;
+    color: white;
+    text-align: center;
+}
+
+.naslovna h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.naslovna p {
+    max-width: 620px;
+    margin: 0 auto 24px;
+    font-size: 21px;
+}
+
+.naslovna img {
+    width: 400px;
+    margin: 15px auto;
+    padding: 20px;
+}
+
+.tri-kolone {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.kartica {
+    padding: 24px;
+    border-top: 10px solid #17212e;
+    background: white;
+}
+
+.kartica > i {
+    margin-bottom: 12px;
+    font-size: 30px;
+}
+
+.crvena {
+    border-top-color: red;
+}
+
+.crvena > i {
+    color: red;
+}
+
+.plava {
+    border-top-color: blue;
+}
+
+.plava > i {
+    color: blue;
+}
+
+.zelena {
+    border-top-color: green;
+}
+
+.zelena > i {
+    color: green;
+}
+
+.galerija img {
+    width: 100%;
+}
+
+
+.forma {
+    padding: 24px;
+    border-left: 8px solid blue;
+    background: white;
+}
+
+.polja {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.polja label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    background: white;
+    color: #17212e;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+}
+
+.potvrda {
+    display: none;
+    margin-bottom: 16px;
+    padding: 14px 20px;
+    background: orange;
+}
+
+.potvrda:target {
+    display: block;
+}
+
+
+.autor {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 24px;
+}
+
+.autor img {
+    width: 300px;
+    border: 8px solid white;
+}
+
+.autor dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 24px;
+    margin-bottom: 24px;
+}
+
+.autor dt {
+    font-weight: bold;
+}
+
+
+.podnozje {
+    padding: 28px 0;
+    background: #17212e;
+    color: white;
+    font-size: 16px;
+}
+
+.podnozje .omotac {
+    display: flex;
+    justify-content: space-between;
+}
+
+.podnozje i {
+    width: 22px;
+    padding-right: 40px;
+    color: orange;
+}
+
+address {
+    font-style: normal;
+}
+
+.podnozje a {
+    color: white;
+}
